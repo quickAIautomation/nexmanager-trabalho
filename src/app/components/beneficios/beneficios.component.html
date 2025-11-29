@@ -1,0 +1,18 @@
+<section class="beneficios" id="beneficios">
+  <div class="container">
+    <div class="section-header">
+      <h2>Por que Escolher Nossas Soluções de IA?</h2>
+      <p>Resultados comprovados que transformam negócios</p>
+    </div>
+    <div class="beneficios-grid">
+      <div class="beneficio-item" *ngFor="let beneficio of beneficios" appFadeIn>
+        <div class="beneficio-icon">
+          <i [class]="beneficio.iconClass"></i>
+        </div>
+        <h3>{{ beneficio.title }}</h3>
+        <p>{{ beneficio.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+

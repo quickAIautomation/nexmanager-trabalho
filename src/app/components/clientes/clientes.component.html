@@ -1,0 +1,15 @@
+<section class="clientes" id="clientes">
+  <div class="container">
+    <div class="section-header">
+      <h2>Empresas que Confiam na Quick AI</h2>
+      <p>Junte-se a centenas de empresas que já transformaram seus resultados</p>
+    </div>
+    <div class="clientes-grid">
+      <div class="cliente-item" *ngFor="let cliente of clientes">
+        <div class="cliente-logo">{{ cliente.logo }}</div>
+        <p class="cliente-nome">{{ cliente.nome }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+

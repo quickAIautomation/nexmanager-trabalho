@@ -1,0 +1,29 @@
+<section class="precos" id="precos">
+  <div class="container">
+    <div class="section-header">
+      <h2>Planos que Cabem no seu Orçamento</h2>
+      <p>Escolha o plano ideal para seu negócio</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card" [class.featured]="plano.featured" *ngFor="let plano of planos">
+        <div class="badge" *ngIf="plano.featured">Mais Popular</div>
+        <div class="pricing-header">
+          <h3>{{ plano.nome }}</h3>
+          <div class="price" *ngIf="plano.preco">
+            <span class="currency">R$</span>
+            <span class="amount">{{ plano.preco }}</span>
+            <span class="period">{{ plano.periodo }}</span>
+          </div>
+          <div class="price custom-price" *ngIf="plano.customPrice">
+            <span class="custom-price-text">{{ plano.customPrice }}</span>
+          </div>
+        </div>
+        <ul class="pricing-features">
+          <li *ngFor="let feature of plano.features"><i class="fa-solid fa-check"></i> {{ feature }}</li>
+        </ul>
+        <a (click)="scrollToSection('contato-form')" class="btn btn-outline" [class.btn-primary]="plano.featured" [attr.aria-label]="'Escolher plano ' + plano.nome">{{ plano.buttonText }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+

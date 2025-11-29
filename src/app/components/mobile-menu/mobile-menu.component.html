@@ -1,0 +1,48 @@
+<button 
+  class="mobile-menu-toggle"
+  (click)="toggleMenu()"
+  [attr.aria-expanded]="isOpen"
+  aria-label="Menu de navegação"
+  aria-controls="mobile-menu">
+  <i [class]="isOpen ? 'fa-solid fa-times' : 'fa-solid fa-bars'"></i>
+</button>
+
+<nav 
+  class="mobile-menu" 
+  [class.open]="isOpen"
+  id="mobile-menu"
+  role="navigation"
+  aria-label="Menu principal">
+  <div class="mobile-menu-content">
+    <a (click)="scrollToSection('home')" class="mobile-menu-link">
+      <i class="fa-solid fa-home"></i> Início
+    </a>
+    <a (click)="scrollToSection('produtos')" class="mobile-menu-link">
+      <i class="fa-solid fa-box"></i> Produtos
+    </a>
+    <a (click)="scrollToSection('comparacao')" class="mobile-menu-link">
+      <i class="fa-solid fa-balance-scale"></i> Comparar
+    </a>
+    <a (click)="scrollToSection('beneficios')" class="mobile-menu-link">
+      <i class="fa-solid fa-star"></i> Benefícios
+    </a>
+    <a (click)="scrollToSection('precos')" class="mobile-menu-link">
+      <i class="fa-solid fa-tag"></i> Preços
+    </a>
+    <a (click)="scrollToSection('faq')" class="mobile-menu-link">
+      <i class="fa-solid fa-question-circle"></i> FAQ
+    </a>
+    <a (click)="scrollToSection('contato-form')" class="mobile-menu-link mobile-menu-cta">
+      <i class="fa-solid fa-envelope"></i> Contato
+    </a>
+    <a 
+      href="https://wa.me/5544991569003?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20Quick%20AI."
+      target="_blank"
+      class="mobile-menu-link mobile-menu-whatsapp">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+</nav>
+
+<div class="mobile-menu-overlay" [class.open]="isOpen" (click)="closeMenu()"></div>
+

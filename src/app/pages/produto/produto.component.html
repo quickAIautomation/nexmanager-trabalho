@@ -1,0 +1,163 @@
+<section class="produto-page">
+  <app-scroll-progress></app-scroll-progress>
+  
+  <!-- Botão Voltar fixo no canto superior esquerdo -->
+  <button class="btn-voltar" (click)="voltar()" aria-label="Voltar para página inicial">
+    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar
+  </button>
+  
+  <div class="container">
+    <app-breadcrumbs></app-breadcrumbs>
+
+    <!-- Hero Section com CTA Imediato -->
+    <div class="produto-hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i [class]="produto?.iconClass"></i>
+          <span>{{ produto?.nome }}</span>
+        </div>
+        <h1>{{ produto?.titulo }}</h1>
+        <p class="hero-description">{{ produto?.descricao }}</p>
+        
+        <!-- CTA Principal no Hero -->
+        <div class="hero-cta">
+          <button class="btn-primary-hero" (click)="openWhatsApp()">
+            <i class="fa-brands fa-whatsapp"></i>
+            Falar com Especialista Agora
+          </button>
+          <button class="btn-secondary-hero" (click)="scrollToFeatures()">
+            <i class="fa-solid fa-arrow-down"></i>
+            Ver Recursos
+          </button>
+        </div>
+      </div>
+      
+      <!-- Stats/Benefícios Rápidos -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="stat-content">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Disponível</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-rocket"></i></div>
+          <div class="stat-content">
+            <div class="stat-number">24h</div>
+            <div class="stat-label">Implementação</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="stat-content">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">LGPD</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features em Grid Visual -->
+    <div class="features-section" id="features">
+      <div class="section-header-inline">
+        <h2>Recursos Principais</h2>
+        <p>Descubra o que torna o {{ produto?.nome }} a escolha ideal</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" *ngFor="let feature of produto?.features">
+          <div class="feature-icon">
+            <i class="fa-solid fa-check-circle"></i>
+          </div>
+          <h3>{{ feature }}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Layout Duas Colunas: Descrição + Feedbacks -->
+    <div class="content-grid">
+      <!-- Coluna Esquerda: Descrição -->
+      <div class="content-main">
+        <div class="descricao-section">
+          <h2>Sobre o {{ produto?.nome }}</h2>
+          <div class="descricao-completa" [innerHTML]="produto?.descricaoCompleta"></div>
+        </div>
+
+        <!-- Imagens de Conversas -->
+        <div class="conversas-section">
+          <h2>Veja Nossa IA em Ação</h2>
+          <p class="section-subtitle">Exemplos reais de conversas com nossos clientes</p>
+          <div class="conversas-grid">
+            <div class="conversa-card" *ngFor="let conversa of conversasImagens">
+              <div class="conversa-image">
+                <img [src]="conversa.imagem" [alt]="conversa.titulo" loading="lazy" />
+              </div>
+              <div class="conversa-info">
+                <h3>{{ conversa.titulo }}</h3>
+                <p>{{ conversa.descricao }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna Direita: Sidebar com Feedbacks e CTA -->
+      <aside class="content-sidebar">
+        <!-- Feedbacks Compactos -->
+        <div class="feedbacks-sidebar">
+          <h3>O Que Nossos Clientes Dizem</h3>
+          <div class="feedbacks-list">
+            <div class="feedback-item" *ngFor="let feedback of feedbacks">
+              <div class="feedback-rating-small">
+                <i *ngFor="let i of [1,2,3,4,5]" 
+                   class="fa-star" 
+                   [class.fa-solid]="i <= feedback.avaliacao"
+                   [class.fa-regular]="i > feedback.avaliacao"></i>
+              </div>
+              <p class="feedback-text-small">"{{ feedback.texto }}"</p>
+              <div class="feedback-author-small">
+                <strong>{{ feedback.nome }}</strong> - {{ feedback.empresa }}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Sidebar -->
+        <div class="sidebar-cta">
+          <h3>Pronto para Começar?</h3>
+          <p>Fale com nossos especialistas e descubra como podemos ajudar seu negócio.</p>
+          <a href="#contato-form" class="btn-primary-sidebar">
+            <i class="fa-solid fa-envelope"></i>
+            Preencher Formulário
+          </a>
+          <a href="tel:+5544991569003" class="btn-outline-sidebar">
+            <i class="fa-solid fa-phone"></i>
+            Ligar Agora
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- CTA Final -->
+    <div class="cta-final">
+      <div class="cta-content">
+        <h2>Transforme seu Negócio Hoje</h2>
+        <p>Junte-se a centenas de empresas que já revolucionaram seu atendimento com {{ produto?.nome }}</p>
+        <div class="cta-buttons">
+          <a href="#contato-form" class="btn-primary-large">
+            <i class="fa-solid fa-envelope"></i>
+            Solicitar Demonstração
+          </a>
+          <a href="tel:+5544991569003" class="btn-outline-large">
+            <i class="fa-solid fa-phone"></i>
+            Ligar Agora
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

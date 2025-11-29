@@ -1,0 +1,32 @@
+<section class="faq-section" id="faq" appFadeIn>
+  <div class="container">
+    <div class="section-header">
+      <h2>Perguntas Frequentes</h2>
+      <p>Tire suas dúvidas sobre nossas soluções de automação com IA</p>
+    </div>
+    
+    <div class="faq-container">
+      <div class="faq-item" *ngFor="let faq of faqs; let i = index" [class.open]="faq.isOpen">
+        <button 
+          class="faq-question" 
+          (click)="toggleFaq(i)"
+          [attr.aria-expanded]="faq.isOpen"
+          [attr.aria-controls]="'faq-answer-' + i"
+          type="button">
+          <span class="faq-question-text">{{ faq.question }}</span>
+          <i class="fa-solid fa-chevron-down faq-icon" [class.rotated]="faq.isOpen"></i>
+        </button>
+        <div 
+          class="faq-answer" 
+          [id]="'faq-answer-' + i"
+          [attr.aria-hidden]="!faq.isOpen"
+          [style.max-height]="faq.isOpen ? '500px' : '0'">
+          <div class="faq-answer-content">
+            <p>{{ faq.answer }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+

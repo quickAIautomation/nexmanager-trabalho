@@ -1,0 +1,10 @@
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+  <ol>
+    <li *ngFor="let breadcrumb of breadcrumbs; let last = last">
+      <a *ngIf="breadcrumb.url && !last" [routerLink]="breadcrumb.url">{{ breadcrumb.label }}</a>
+      <span *ngIf="!breadcrumb.url || last" [attr.aria-current]="last ? 'page' : null">{{ breadcrumb.label }}</span>
+      <i *ngIf="!last" class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </li>
+  </ol>
+</nav>
+

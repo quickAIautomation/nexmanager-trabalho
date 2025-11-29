@@ -1,0 +1,59 @@
+<section class="comparacao-section" id="comparacao" appFadeIn>
+  <div class="container">
+    <div class="section-header">
+      <h2>Compare Nossas Soluções</h2>
+      <p>Escolha a automação ideal para o seu negócio</p>
+    </div>
+    
+    <div class="comparacao-table-wrapper">
+      <table class="comparacao-table">
+        <thead>
+          <tr>
+            <th class="feature-column">Funcionalidade</th>
+            <th class="product-column">
+              <div class="product-header">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span>Quick Med</span>
+                <button class="btn-link" (click)="goToProduto('quick-med')">Saiba mais</button>
+              </div>
+            </th>
+            <th class="product-column">
+              <div class="product-header">
+                <i class="fa-solid fa-car"></i>
+                <span>Quick AUTO</span>
+                <button class="btn-link" (click)="goToProduto('quick-auto')">Saiba mais</button>
+              </div>
+            </th>
+            <th class="product-column">
+              <div class="product-header">
+                <i class="fa-solid fa-spa"></i>
+                <span>Quick Beauty</span>
+                <button class="btn-link" (click)="goToProduto('quick-beauty')">Saiba mais</button>
+              </div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let feature of features">
+            <td class="feature-name">{{ feature.name }}</td>
+            <td class="feature-value">
+              <i class="fa-solid" [ngClass]="getIcon(feature.quickMed)" [class]="getIconClass(feature.quickMed)"></i>
+            </td>
+            <td class="feature-value">
+              <i class="fa-solid" [ngClass]="getIcon(feature.quickAuto)" [class]="getIconClass(feature.quickAuto)"></i>
+            </td>
+            <td class="feature-value">
+              <i class="fa-solid" [ngClass]="getIcon(feature.quickBeauty)" [class]="getIconClass(feature.quickBeauty)"></i>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="comparacao-cta">
+      <p>Não encontrou o que procura? Entre em contato e vamos criar uma solução personalizada para você!</p>
+      <a href="#contato-form" class="btn btn-primary" (click)="scrollToContact($event)">Falar com Especialista</a>
+    </div>
+  </div>
+</section>
+

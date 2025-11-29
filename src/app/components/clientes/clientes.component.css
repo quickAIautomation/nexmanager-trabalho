@@ -1,0 +1,45 @@
+.clientes {
+  padding: 4rem 2rem;
+  background-color: var(--bg-white);
+  border-top: var(--border-thin);
+  border-bottom: var(--border-thin);
+}
+
+.clientes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+  align-items: center;
+}
+
+.cliente-item {
+  text-align: center;
+  padding: 1.5rem;
+  opacity: 0.7;
+  transition: all 0.3s;
+}
+
+.cliente-item:hover {
+  opacity: 1;
+  transform: translateY(-5px);
+}
+
+.cliente-logo {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.cliente-nome {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .clientes-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1.5rem;
+  }
+}
+

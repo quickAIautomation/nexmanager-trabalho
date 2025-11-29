@@ -1,0 +1,47 @@
+.beneficios {
+  padding: 6rem 2rem;
+  background-color: var(--bg-white);
+  border-top: var(--border-thin);
+  border-bottom: var(--border-thin);
+}
+
+.beneficios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.beneficio-item {
+  text-align: center;
+  padding: 2rem;
+}
+
+.beneficio-icon {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.beneficio-icon i {
+  font-size: 3.5rem;
+  color: var(--primary-color);
+  transition: transform 0.3s ease;
+}
+
+.beneficio-item:hover .beneficio-icon i {
+  transform: scale(1.1);
+}
+
+.beneficio-item h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-dark);
+}
+
+.beneficio-item p {
+  color: var(--text-light);
+  line-height: 1.7;
+}
+

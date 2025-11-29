@@ -3,70 +3,339 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NexManager - Solução Empresarial</title>
+    <title>AI Solutions - Revolucione seu Negócio com Inteligência Artificial</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
   <body>
     <header>
       <div class="container">
-        <h1>NexManager Solutions</h1>
+        <div class="logo">
+          <h1>🤖 AI Solutions</h1>
+        </div>
         <nav>
-          <a href="#home">Home</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#funcionalidades">Funcionalidades</a>
-          <a href="#contato">Contato</a>
+          <a href="#home">Início</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#beneficios">Benefícios</a>
+          <a href="#precos">Preços</a>
+          <a href="#contato" class="btn-nav">Contato</a>
         </nav>
       </div>
     </header>
 
-    <section class="banner" id="home">
-      <div class="banner-content">
-        <a href="#contato" class="btn fale-conosco">Fale conosco</a>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1 class="hero-title">Transforme seu Negócio com <span class="gradient-text">Inteligência Artificial</span></h1>
+        <p class="hero-subtitle">Soluções de IA prontas para uso que aumentam produtividade, reduzem custos e impulsionam resultados</p>
+        <div class="hero-buttons">
+          <a href="#precos" class="btn btn-primary">Ver Planos</a>
+          <a href="#produtos" class="btn btn-secondary">Explorar Produtos</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">10K+</div>
+            <div class="stat-label">Empresas Confiam</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Satisfação</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">5x</div>
+            <div class="stat-label">ROI Médio</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="sobre" id="sobre">
+    <section class="produtos" id="produtos">
       <div class="container">
-        <h2>Sobre o NexManager</h2>
-        <p>
-          O NexManager é uma plataforma intuitiva que ajuda sua empresa a
-          controlar finanças, estoque e clientes, tudo em um só lugar.
-        </p>
-      </div>
-    </section>
-
-    <section class="funcionalidades" id="funcionalidades">
-      <div class="container">
-        <h2>Funcionalidades</h2>
+        <div class="section-header">
+          <h2>Nossos Produtos de IA</h2>
+          <p>Soluções inteligentes para cada necessidade do seu negócio</p>
+        </div>
         <div class="cards">
           <div class="card">
-            <h3>Gestão Financeira</h3>
-            <p>Controle suas finanças, fluxo de caixa e relatórios.</p>
+            <div class="card-icon">💬</div>
+            <h3>Chatbot Inteligente</h3>
+            <p>Atendimento 24/7 automatizado com IA conversacional avançada. Reduza custos e melhore a experiência do cliente.</p>
+            <ul class="card-features">
+              <li>✓ Respostas instantâneas</li>
+              <li>✓ Integração fácil</li>
+              <li>✓ Suporte multilíngue</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
           </div>
           <div class="card">
-            <h3>Gestão de Estoque</h3>
-            <p>Acompanhe entradas, saídas e estoque mínimo.</p>
+            <div class="card-icon">📊</div>
+            <h3>Análise Preditiva</h3>
+            <p>Previsões precisas com machine learning. Antecipe tendências, otimize estoque e tome decisões baseadas em dados.</p>
+            <ul class="card-features">
+              <li>✓ Previsões precisas</li>
+              <li>✓ Dashboards em tempo real</li>
+              <li>✓ Alertas inteligentes</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
           </div>
           <div class="card">
-            <h3>Relatórios Inteligentes</h3>
-            <p>Geração de gráficos e indicadores de desempenho.</p>
+            <div class="card-icon">✍️</div>
+            <h3>Geração de Conteúdo</h3>
+            <p>Crie textos, artigos e campanhas em segundos. IA treinada para produzir conteúdo de alta qualidade e relevante.</p>
+            <ul class="card-features">
+              <li>✓ Múltiplos formatos</li>
+              <li>✓ SEO otimizado</li>
+              <li>✓ Tom personalizado</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Análise de Sentimentos</h3>
+            <p>Entenda o que seus clientes realmente pensam. Analise reviews, comentários e feedbacks em escala.</p>
+            <ul class="card-features">
+              <li>✓ Análise em tempo real</li>
+              <li>✓ Múltiplas fontes</li>
+              <li>✓ Relatórios detalhados</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">🖼️</div>
+            <h3>Processamento de Imagens</h3>
+            <p>Reconhecimento facial, classificação automática e análise visual. Automatize processos com visão computacional.</p>
+            <ul class="card-features">
+              <li>✓ Reconhecimento preciso</li>
+              <li>✓ Processamento rápido</li>
+              <li>✓ API simples</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Automação Inteligente</h3>
+            <p>Automatize tarefas repetitivas com IA. Workflows inteligentes que aprendem e se adaptam ao seu processo.</p>
+            <ul class="card-features">
+              <li>✓ Automação completa</li>
+              <li>✓ Aprendizado contínuo</li>
+              <li>✓ Integrações nativas</li>
+            </ul>
+            <a href="#precos" class="card-link">Saiba mais →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios" id="beneficios">
+      <div class="container">
+        <div class="section-header">
+          <h2>Por que Escolher Nossas Soluções de IA?</h2>
+          <p>Resultados comprovados que transformam negócios</p>
+        </div>
+        <div class="beneficios-grid">
+          <div class="beneficio-item">
+            <div class="beneficio-icon">⚡</div>
+            <h3>Implementação Rápida</h3>
+            <p>Comece a usar em menos de 24 horas. Sem necessidade de equipe técnica especializada.</p>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon">💰</div>
+            <h3>ROI Comprovado</h3>
+            <p>Nossos clientes veem retorno sobre investimento em média de 3 meses.</p>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon">🔒</div>
+            <h3>Segurança Máxima</h3>
+            <p>Dados protegidos com criptografia de ponta e conformidade com LGPD.</p>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon">📈</div>
+            <h3>Escalável</h3>
+            <p>Cresça sem limites. Nossas soluções escalam conforme sua necessidade.</p>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon">🎓</div>
+            <h3>Suporte Dedicado</h3>
+            <p>Equipe especializada disponível para ajudar você a maximizar resultados.</p>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon">🔄</div>
+            <h3>Atualizações Constantes</h3>
+            <p>Novos recursos e melhorias lançados regularmente, sem custo adicional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="precos" id="precos">
+      <div class="container">
+        <div class="section-header">
+          <h2>Planos que Cabem no seu Orçamento</h2>
+          <p>Escolha o plano ideal para seu negócio</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Starter</h3>
+              <div class="price">
+                <span class="currency">R$</span>
+                <span class="amount">497</span>
+                <span class="period">/mês</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Até 1.000 requisições/mês</li>
+              <li>✓ 1 produto de IA</li>
+              <li>✓ Suporte por email</li>
+              <li>✓ Documentação completa</li>
+              <li>✓ Atualizações incluídas</li>
+            </ul>
+            <a href="#contato" class="btn btn-outline">Começar Agora</a>
+          </div>
+          <div class="pricing-card featured">
+            <div class="badge">Mais Popular</div>
+            <div class="pricing-header">
+              <h3>Professional</h3>
+              <div class="price">
+                <span class="currency">R$</span>
+                <span class="amount">1.497</span>
+                <span class="period">/mês</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Até 10.000 requisições/mês</li>
+              <li>✓ Todos os produtos de IA</li>
+              <li>✓ Suporte prioritário</li>
+              <li>✓ Treinamento incluso</li>
+              <li>✓ Integrações personalizadas</li>
+              <li>✓ SLA garantido</li>
+            </ul>
+            <a href="#contato" class="btn btn-primary">Começar Agora</a>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise</h3>
+              <div class="price">
+                <span class="currency">R$</span>
+                <span class="amount">4.997</span>
+                <span class="period">/mês</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Requisições ilimitadas</li>
+              <li>✓ Todos os produtos + customizações</li>
+              <li>✓ Suporte 24/7 dedicado</li>
+              <li>✓ Gerente de conta exclusivo</li>
+              <li>✓ Modelos personalizados</li>
+              <li>✓ On-premise disponível</li>
+            </ul>
+            <a href="#contato" class="btn btn-outline">Falar com Vendas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <h2>O que Nossos Clientes Dizem</h2>
+          <p>Histórias reais de transformação</p>
+        </div>
+        <div class="testimonials">
+          <div class="testimonial">
+            <div class="testimonial-content">
+              <p>"A implementação do chatbot reduziu nosso tempo de resposta em 80% e aumentou a satisfação dos clientes significativamente."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div class="author-info">
+                <div class="author-name">Maria Costa</div>
+                <div class="author-role">CEO, TechStart</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-content">
+              <p>"A análise preditiva nos ajudou a otimizar nosso estoque e reduzir custos em 35%. ROI impressionante!"</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">JS</div>
+              <div class="author-info">
+                <div class="author-name">João Silva</div>
+                <div class="author-role">Diretor de Operações, RetailPlus</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-content">
+              <p>"A geração de conteúdo automatizou nossa produção de marketing. Agora criamos 10x mais conteúdo com a mesma equipe."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div class="author-info">
+                <div class="author-name">Ana Santos</div>
+                <div class="author-role">CMO, Digital Agency</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <section class="cta">
-      <h2>Pronto para transformar sua empresa?</h2>
-      <a href="#contato" class="btn">Entre em contato</a>
+      <div class="container">
+        <h2>Pronto para Revolucionar seu Negócio?</h2>
+        <p>Junte-se a milhares de empresas que já transformaram seus resultados com IA</p>
+        <div class="cta-buttons">
+          <a href="#contato" class="btn btn-primary btn-large">Começar Agora</a>
+          <a href="#produtos" class="btn btn-secondary btn-large">Ver Demonstração</a>
+        </div>
+      </div>
     </section>
 
     <footer id="contato">
       <div class="container">
-        <p>&copy; 2025 NexTech Solutions - Todos os direitos reservados</p>
-        <p>
-          Nos siga: <a href="#">Instagram</a> | <a href="#">LinkedIn</a> |
-          <a href="#">Facebook</a>
-        </p>
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>🤖 AI Solutions</h3>
+            <p>Transformando negócios com inteligência artificial.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Produtos</h4>
+            <ul>
+              <li><a href="#produtos">Chatbot</a></li>
+              <li><a href="#produtos">Análise Preditiva</a></li>
+              <li><a href="#produtos">Geração de Conteúdo</a></li>
+              <li><a href="#produtos">Todos os Produtos</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Empresa</h4>
+            <ul>
+              <li><a href="#beneficios">Sobre Nós</a></li>
+              <li><a href="#depoimentos">Cases de Sucesso</a></li>
+              <li><a href="#contato">Contato</a></li>
+              <li><a href="#precos">Preços</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contato</h4>
+            <ul>
+              <li>📧 contato@aisolutions.com.br</li>
+              <li>📱 (11) 9999-9999</li>
+              <li>📍 São Paulo, Brasil</li>
+            </ul>
+            <div class="social-links">
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 AI Solutions - Todos os direitos reservados</p>
+        </div>
       </div>
     </footer>
   </body>

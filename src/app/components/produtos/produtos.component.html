@@ -1,0 +1,22 @@
+<section class="produtos" id="produtos">
+  <div class="container">
+    <div class="section-header">
+      <h2>Nossos Tipos de Automação</h2>
+      <p>Soluções especializadas de IA para diferentes segmentos do mercado</p>
+    </div>
+    <div class="cards">
+      <div class="card" *ngFor="let produto of produtos" appFadeIn>
+        <div class="card-icon">
+          <i [class]="produto.iconClass"></i>
+        </div>
+        <h3>{{ produto.title }}</h3>
+        <p>{{ produto.description }}</p>
+        <ul class="card-features">
+          <li *ngFor="let feature of produto.features"><i class="fa-solid fa-check"></i> {{ feature }}</li>
+        </ul>
+        <a (click)="goToProduto(produto.id)" class="card-link" [attr.aria-label]="'Saiba mais sobre ' + produto.title">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+

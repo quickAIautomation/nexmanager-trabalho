@@ -1,0 +1,38 @@
+.cta {
+  padding: 6rem 2rem;
+  background: var(--primary-color);
+  color: white;
+  text-align: center;
+  border-top: var(--border-thin);
+  border-bottom: var(--border-thin);
+}
+
+.cta h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.95;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-buttons a {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .cta h2 {
+    font-size: 2rem;
+  }
+}
+
